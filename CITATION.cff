@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "SpectroChain-ColdChain: spectroscopy-driven optical sensing and adaptive blockchain scheduling for pharmaceutical cold-chain monitoring"
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+authors:
+  - family-names: "D"
+    given-names: "Aswini"
+    affiliation: "Department of Computer Science and Engineering, Kumaraguru College of Technology, Coimbatore, India"
+    email: "aswinid584@outlook.com"
+  - family-names: "N"
+    given-names: "Suganthi"
+    affiliation: "Department of Computer Science and Engineering, Kumaraguru College of Technology, Coimbatore, India"
+repository-code: "https://github.com/USERNAME/SpectroChain-ColdChain"
+preferred-citation:
+  type: article
+  title: "Spectroscopy-Driven Intelligent Optical Sensing and Machine Learning-Based Adaptive Blockchain Optimization for Pharmaceutical Cold-Chain Monitoring"
+  authors:
+    - family-names: "D"
+      given-names: "Aswini"
+    - family-names: "N"
+      given-names: "Suganthi"
+  journal: "Scientific Reports"
+  year: 2026
+  status: submitted
